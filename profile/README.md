@@ -21,7 +21,6 @@ Core methods and libraries underpinning most of our analysis pipelines.
 - [**parafac2**](https://github.com/meyer-lab/parafac2) — Scalable PARAFAC2 implementation with line search
 - [**tensorpack**](https://github.com/meyer-lab/tensorpack) — Collection of tensor factorization methods from the Meyer lab
 - [**FastPIDC.jl**](https://github.com/meyer-lab/FastPIDC.jl) — Infers undirected networks from data
-- [**Pf2-scRNAseq**](https://github.com/meyer-lab/Pf2-scRNAseq) — Pf2 tensor factorization applied to single-cell RNA-seq
 
 ## Systems serology & receptor binding
 
